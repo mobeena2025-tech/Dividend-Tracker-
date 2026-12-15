@@ -1,0 +1,19 @@
+# One company per line. Part of the name is enough. Edit to suit you.
+# Shares
+Infosys
+Tata Consultancy
+HCL Technologies
+ITC Limited
+Hindustan Unilever
+Coal India
+Power Grid
+NTPC
+Nestle India
+# REITs and InvITs
+REIT
+InvIT
+Embassy Office Parks
+Mindspace Business Parks
+Brookfield India
+Nexus Select
+IndiGrid
